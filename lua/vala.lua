@@ -30,7 +30,7 @@ return function(_U)
       (errordomain_declaration (errorcode (identifier) @name) @definition.variant (#set! kept "true"))
       (delegate_declaration (symbol (identifier) @name)) @definition.type
 
-      (namespace_member (method_declaration (symbol (identifier) @name) @definition.function))
+      (namespace_member (method_declaration (symbol (identifier) @name)) @definition.function)
       (method_declaration (symbol (identifier) @name)) @definition.method
       (creation_method_declaration (symbol (identifier) @name)) @definition.method
       (destructor_declaration (identifier) @name) @definition.method
